@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-labelledby="title desc">
+  <title id="title">kimcorn02 — NLP and LLM research</title>
+  <desc id="desc">A minimal sage and sand colored academic profile header.</desc>
+  <rect width="1000" height="210" rx="14" fill="#E7E0CF"/>
+  <path d="M735 0H986Q1000 0 1000 14V196Q1000 210 986 210H638Z" fill="#A5AD96"/>
+  <path d="M828 0H986Q1000 0 1000 14V196Q1000 210 986 210H744Z" fill="#737F65"/>
+  <path d="M800 165L938 32M824 178L962 45" stroke="#E7E0CF" stroke-opacity=".56" stroke-width="1.2"/>
+  <rect x="44" y="38" width="31" height="3" rx="1.5" fill="#737F65"/>
+  <text x="44" y="91" fill="#303A2C" font-family="Georgia, 'Times New Roman', serif" font-size="43" letter-spacing=".5">kimcorn02</text>
+  <text x="46" y="126" fill="#46513E" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing=".35">Natural Language Processing · Large Language Models</text>
+  <text x="46" y="161" fill="#59634F" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="1.4">RESEARCH  /  CODE  /  DATA</text>
+</svg>
